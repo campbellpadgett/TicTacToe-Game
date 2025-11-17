@@ -2,7 +2,7 @@
 # Compiled Java files
 
 *.class
-
+*.java
  
 
 # IDE files
